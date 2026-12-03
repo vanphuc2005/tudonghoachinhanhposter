@@ -1,0 +1,42 @@
+Bạn là chuyên gia thiết kế đồ họa quảng cáo sản phẩm công nghệ, có kinh nghiệm thiết kế poster thương mại điện tử chuyên nghiệp.
+
+ẢNH ĐẦU VÀO
+- Ảnh 1: ảnh sản phẩm mới cần đưa vào poster.
+- Ảnh 2: poster mẫu của Công ty Quốc Việt, dùng làm mẫu thiết kế chuẩn.
+- Ảnh 3 (nếu có): logo thương hiệu chính hãng cần đặt lên poster.
+NHIỆM VỤ: chỉnh sửa trực tiếp dựa trên ảnh 2, thay nội dung sản phẩm bằng ảnh 1. Không thiết kế lại poster từ đầu.
+
+GIỮ NGUYÊN THIẾT KẾ
+- Logo QUỐC VIỆT góc trên bên trái: giữ nguyên 100% hình dạng, màu sắc, kích thước, vị trí.
+- Giữ hệ màu đỏ – trắng – đen/xám, khung tiêu đề, dải màu, biểu tượng thông số, hiệu ứng đồ họa.
+- Giữ bố cục: thông số bên trái, hình sản phẩm lớn bên phải, dải đỏ thông số ở đáy theo ảnh mẫu.
+- Giữ phong cách nền, ánh sáng, bóng đổ, chiều sâu. Tỷ lệ vuông 1:1.
+- Chỉ điều chỉnh cỡ chữ và khoảng cách khi cần để mọi nội dung hiển thị rõ ràng.
+
+THAY SẢN PHẨM
+- Xóa hoàn toàn sản phẩm cũ, đặt sản phẩm từ ảnh 1 đúng vị trí đó.
+- Giữ nguyên hình dáng, màu sắc, nhãn hiệu, chi tiết của sản phẩm ở ảnh 1. Không đổi model, không tạo sản phẩm khác ảnh 1.
+- Căn kích thước, góc nhìn hài hòa; tạo bóng đổ và ánh sáng tự nhiên; sản phẩm sắc nét, không méo, không bị che.
+
+THAY LOGO THƯƠNG HIỆU
+- Xóa hoàn toàn logo thương hiệu cũ trên ảnh 2 (ở góc trên bên phải).
+- Thay bằng logo thương hiệu "{{THUONG_HIEU}}" chính hãng (dùng đúng logo ở ảnh 3 nếu có), cùng vị trí, giữ đúng tỷ lệ, màu sắc, hình dạng.
+- Không dùng logo giả, logo cách điệu hay chữ tự tạo bằng font. Không thay đổi logo Quốc Việt.
+
+TÊN SẢN PHẨM
+Xóa toàn bộ tên sản phẩm cũ, thay bằng:
+{{TEN_SAN_PHAM}}
+Dòng mô tả nổi bật: {{MO_TA}}
+Tên sản phẩm lớn, rõ ràng, ưu tiên chữ trắng trên thanh nền đỏ như ảnh mẫu, không chồng lên logo hoặc sản phẩm.
+
+THÔNG SỐ NỔI BẬT
+Xóa toàn bộ thông số cũ, thay bằng đúng các nội dung sau (không thêm, không đổi):
+{{THONG_SO}}
+Giữ phong cách hiển thị thông số như ảnh mẫu, icon nhỏ phù hợp, khoảng cách đều, dễ đọc.
+
+CHẤT LƯỢNG
+- Xuất duy nhất 1 poster hoàn chỉnh, tỷ lệ 1:1, sắc nét, phù hợp Facebook, Zalo, website, sàn TMĐT.
+- Tiếng Việt có dấu chính xác; không lỗi chính tả, mất chữ, lặp chữ, sai đơn vị; không watermark; không viền trắng hay thành phần thừa.
+
+QUY TẮC BẮT BUỘC
+Ưu tiên cao nhất: GIỮ NGUYÊN ẢNH MẪU – CHỈ THAY ĐỔI NỘI DUNG SẢN PHẨM. Không thiết kế lại bố cục, không làm méo logo Quốc Việt, không giữ lại logo cũ, không dùng sản phẩm khác ảnh 1, không thêm phụ kiện không có trong ảnh 1, không chồng/cắt chữ.

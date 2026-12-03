@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quốc Việt Computer – Trình Tạo Poster AI</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/logo.png">
+
+  <!-- CSS riêng biệt -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="left">
+      <span class="badge-official">QUỐC VIỆT COMPUTER</span>
+      <span>Hệ thống phân phối máy tính & thiết bị công nghệ chính hãng</span>
+    </div>
+    <div class="right">
+      <div class="hotline">
+        <span>Hotline:</span> 09.6869.1011
+      </div>
+      <span>|</span>
+      <span>Website: <b>qvc.vn</b></span>
+    </div>
+  </div>
+
+  <!-- HEADER CHÍNH -->
+  <header class="main-header">
+    <div class="header-brand">
+      <a href="https://qvc.vn" target="_blank" rel="noopener" class="logo-link" title="Quốc Việt Computer & Technology">
+        <img src="img/logo.png" alt="Quốc Việt Computer & Technology" class="brand-logo-img">
+      </a>
+      <div class="header-divider"></div>
+      <div class="header-title-badge">
+        <div class="app-tagline">
+          Poster AI Studio <span class="pill">PRO</span>
+        </div>
+        <div class="app-sub">Thay thế sản phẩm & thông số vào mẫu poster Quốc Việt</div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <div class="status-pill">
+        <i></i> Hệ thống sẵn sàng
+      </div>
+    </div>
+  </header>
+
+  <!-- BANNER GIỚI THIỆU TÔNG ĐỎ QUỐC VIỆT -->
+  <div class="hero-banner">
+    <div class="hero-content">
+      <h1>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+        </svg>
+        CÔNG NGHỆ KIẾN TẠO TƯƠNG LAI
+      </h1>
+      <p>Hệ thống tự động đồng bộ sản phẩm, căn chỉnh logo và xuất poster sắc nét chuẩn nhận diện thương hiệu Quốc Việt
+        Computer & Technology.</p>
+      <div class="hero-highlights">
+        <div class="hero-tag">✓ Chuẩn nhận diện Quốc Việt</div>
+        <div class="hero-tag">✓ Hugging Face Inference API</div>
+        <div class="hero-tag">✓ Giữ nguyên logo & bố cục gốc</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- CỘT TRÁI: FORM CẤU HÌNH -->
+    <section>
+      <!-- BƯỚC 1: ẢNH ĐẦU VÀO -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="step-number">1</span>
+            Ảnh đầu vào
+          </div>
+          <span class="card-header-badge">Kéo thả hoặc bấm để chọn</span>
+        </div>
+
+        <div class="drops">
+          <!-- ẢNH 1: SẢN PHẨM -->
+          <div class="drop-box">
+            <div class="drop-header">
+              <span class="drop-title">Ảnh 1: Sản phẩm</span>
+              <span class="drop-badge req">Bắt buộc</span>
+            </div>
+            <div class="drop" data-name="product" id="drop-product">
+              <svg class="drop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+              <div class="drop-hint">Chọn hoặc thả ảnh sản phẩm</div>
+            </div>
+          </div>
+
+          <!-- ẢNH 2: PHÔI MẪU QUỐC VIỆT -->
+          <div class="drop-box">
+            <div class="drop-header">
+              <span class="drop-title">Ảnh 2: Phôi mẫu</span>
+              <span class="drop-badge opt" style="background: rgba(34, 197, 94, 0.15); color: #16A34A; border-color: rgba(34, 197, 94, 0.3);">Tự động tạo sẵn</span>
+            </div>
+            <div class="drop" data-name="template" id="drop-template">
+              <svg class="drop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
+              <div class="drop-hint">Dùng phôi sạch Quốc Việt (hoặc thả ảnh mẫu - Tự động xóa sản phẩm cũ)</div>
+            </div>
+          </div>
+
+          <!-- ẢNH 3: LOGO THƯƠNG HIỆU -->
+          <div class="drop-box">
+            <div class="drop-header">
+              <span class="drop-title">Ảnh 3: Logo hãng</span>
+              <span class="drop-badge opt">Khuyên dùng</span>
+            </div>
+            <div class="drop" data-name="logo" id="drop-logo">
+              <svg class="drop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <div class="drop-hint">File logo gốc (Intel, Asus...)</div>
+            </div>
+          </div>
+        </div>
+        <input type="file" id="pick" accept="image/*" hidden>
+      </div>
+
+      <!-- BƯỚC 2: NỘI DUNG POSTER -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="step-number">2</span>
+            Nội dung poster
+          </div>
+          <span class="card-header-badge">AI Tự động tạo thông số riêng</span>
+        </div>
+
+        <!-- BANNER AI TỰ ĐỘNG SINH THÔNG SỐ -->
+        <div style="background: linear-gradient(135deg, rgba(227, 0, 25, 0.08), rgba(255, 95, 0, 0.08)); border: 1.5px dashed rgba(227, 0, 25, 0.35); border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+          <div>
+            <div style="font-weight: 800; font-size: 13.5px; color: #E30019; display: flex; align-items: center; gap: 6px;">
+              <span>🤖</span> AI Tự Động Phân Tích & Sinh Thông Số Kỹ Thuật
+            </div>
+            <div style="font-size: 12px; color: #64748B; margin-top: 2px;">
+              Tự động nhận diện sản phẩm từ ảnh hoặc nhập tên rồi bấm nút để sinh thông số
+            </div>
+          </div>
+          <button type="button" class="btn-primary" id="btn-ai-specs" style="padding: 8px 15px; font-size: 12.5px; white-space: nowrap; box-shadow: 0 4px 12px rgba(227, 0, 25, 0.25); cursor: pointer;">
+            ⚡ AI Tạo Thông Số
+          </button>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="brand">
+            Thương hiệu
+            <span class="desc">Logo sẽ được đặt ở góc phải poster</span>
+          </label>
+          <input type="text" id="brand" value="" placeholder="Ví dụ: Intel, Asus, Gigabyte, MSI, AMD...">
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="name">
+            Tên sản phẩm
+            <span class="desc">Tiêu đề lớn nổi bật</span>
+          </label>
+          <input type="text" id="name" value="" placeholder="Nhập tên đầy đủ của linh kiện / sản phẩm">
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="tag">
+            Dòng mô tả nổi bật
+            <span class="desc">Slogan hoặc đặc điểm cốt lõi</span>
+          </label>
+          <input type="text" id="tag" value="" placeholder="Ví dụ: 6 NHÂN – 12 LUỒNG | BẢO HÀNH 36 THÁNG">
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="specs">
+            Thông số kỹ thuật
+            <span class="desc">Mỗi dòng tương ứng một thông số hiển thị</span>
+          </label>
+          <textarea id="specs" rows="7" placeholder="Nhập mỗi thông số trên một dòng..."></textarea>
+        </div>
+      </div>
+
+      <!-- BƯỚC 3: PROMPT GỬI ĐI -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="step-number">3</span>
+            Prompt tạo Poster AI
+          </div>
+          <button class="btn-secondary" id="reset" title="Tạo lại prompt từ thông tin ở Bước 2">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67" />
+            </svg>
+            Đồng bộ lại Prompt
+          </button>
+        </div>
+        <textarea id="prompt" rows="8" style="font-size:12.5px; font-family:monospace; background:#FAFBFC;"></textarea>
+      </div>
+
+      <!-- BƯỚC 4: THÔNG SỐ XUẤT ẢNH & NÚT TẠO -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <span class="step-number">4</span>
+            Tùy chọn xuất ảnh & Mô hình AI
+          </div>
+          <span class="card-header-badge" id="provider-badge">Hugging Face (FLUX.1)</span>
+        </div>
+
+        <!-- CHỌN MÔ HÌNH TẠO POSTER -->
+        <div class="form-group">
+          <label class="field-label" for="model">
+            Chế độ thiết kế Poster
+            <span class="desc">Chọn phong cách poster Quốc Việt Computer</span>
+          </label>
+          <select id="model">
+            <option value="quocviet-white" selected>🏆 Phôi Sạch Màn Hình Quốc Việt (Tông Trắng Đỏ - Chuẩn Mẫu)</option>
+            <option value="quocviet-vga">⚡ Phôi Sạch Linh Kiện / VGA (Tông Trắng Đỏ Tech - Chuẩn Mẫu)</option>
+            <option value="quocviet-dark">🔥 Phôi Đen Carbon Gaming (Tông Đen Đỏ Gaming)</option>
+            <option value="google/gemini-2.0-flash">🌟 Google Gemini 2.0 Flash (AI Đa phương thức - Cần Google AI Key)</option>
+            <option value="black-forest-labs/FLUX.1-schnell">🤗 Hugging Face FLUX.1 (Cần tài khoản HF có credit)</option>
+          </select>
+        </div>
+
+        <!-- CẤU HÌNH TOKEN / KEY -->
+        <div class="form-group" id="token-box" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+            <label class="field-label" for="apiKey" id="token-label" style="margin-bottom: 0;">
+              API Token / Key (Tuỳ chọn)
+            </label>
+            <a href="https://huggingface.co/settings/tokens" target="_blank" rel="noopener" id="token-help-link"
+              class="token-link">
+              Lấy Token Hugging Face ↗
+            </a>
+          </div>
+          <input type="password" id="apiKey" placeholder="Nhập Token hoặc API Key...">
+          <div id="token-hint" class="token-hint-text">
+            Chế độ Studio Canvas Quốc Việt chạy trực tiếp miễn phí, không cần bất kỳ API Key nào.
+          </div>
+        </div>
+
+        <div class="form-group" style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px;">
+          <label for="autoCleanOld" style="display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; cursor: pointer; color: var(--text-main); margin-bottom: 0;">
+            <input type="checkbox" id="autoCleanOld" checked style="width: 17px; height: 17px; accent-color: var(--qv-red); cursor: pointer;">
+            <span>Tự động xóa sản phẩm cũ & chữ cũ trên ảnh mẫu (Ảnh 2)</span>
+          </label>
+          <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 3px; margin-left: 25px;">
+            Tẩy sạch màn hình/vật thể cũ trên ảnh phôi để ghép sản phẩm mới vào, không bị đè hình.
+          </div>
+        </div>
+
+        <div class="form-group" style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px;">
+          <label for="autoRemoveBg" style="display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; cursor: pointer; color: var(--text-main); margin-bottom: 0;">
+            <input type="checkbox" id="autoRemoveBg" checked style="width: 17px; height: 17px; accent-color: var(--qv-red); cursor: pointer;">
+            <span>Tự động tách nền thông minh (Bảo toàn 100% chi tiết kim loại & viền)</span>
+          </label>
+          <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 3px; margin-left: 25px;">
+            Khử sạch nền trắng studio nhưng giữ nguyên vẹn thanh kim loại, chân đế, chi tiết sáng màu, không bị thủng hay thiếu sót ảnh.
+          </div>
+        </div>
+
+        <div class="row-fields">
+          <div>
+            <label class="field-label" for="size">Kích thước</label>
+            <select id="size">
+              <option value="1024x1024" selected>1024x1024 (Vuông)</option>
+              <option value="1536x1024">1536x1024 (Ngang)</option>
+              <option value="1024x1536">1024x1536 (Dọc)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="quality">Chất lượng</label>
+            <select id="quality">
+              <option value="high" selected>High (Sắc nét)</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="n">Số bản tạo</label>
+            <select id="n">
+              <option value="1" selected>1 bản</option>
+              <option value="2">2 bản</option>
+              <option value="3">3 bản</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-top: 18px;">
+          <button id="go" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+            </svg>
+            Tạo poster ngay
+          </button>
+        </div>
+
+        <div id="status"></div>
+      </div>
+    </section>
+
+    <!-- CỘT PHẢI: KẾT QUẢ POSTER -->
+    <section>
+      <div class="card results-card">
+        <div class="card-header">
+          <div class="card-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--qv-red)" stroke-width="2.2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            Kết quả thiết kế Poster
+          </div>
+          <div class="results-header-actions" id="results-count"></div>
+        </div>
+
+        <div id="results">
+          <div class="empty-state">
+            <div class="empty-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="M21 15l-5-5L5 21" />
+              </svg>
+            </div>
+            <h3>Chưa có poster nào được tạo</h3>
+            <p>Tải ảnh sản phẩm và poster mẫu ở cột bên trái, sau đó nhấn <b>"Tạo poster ngay"</b> để AI tiến hành dựng
+              hình.</p>
+
+            <div class="guide-steps-list">
+              <div class="guide-step-item">
+                <b>Bước 1</b>
+                Tải ảnh sản phẩm và poster mẫu
+              </div>
+              <div class="guide-step-item">
+                <b>Bước 2</b>
+                Điền thông số sản phẩm
+              </div>
+              <div class="guide-step-item">
+                <b>Bước 3</b>
+                Xem và tải poster PNG chất lượng cao
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL XEM CHI TIẾT ẢNH -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <img id="modal-img" src="" alt="Poster chi tiết">
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div><b>CÔNG TY TNHH CÔNG NGHỆ THƯƠNG MẠI & DỊCH VỤ QUỐC VIỆT</b></div>
+    <div style="margin-top: 4px;">Trụ sở chính: TP. Vinh, Tỉnh Nghệ An | Hotline kinh doanh & hỗ trợ:
+      <b>09.6869.1011</b>
+    </div>
+    <div class="footer-links">
+      <a href="https://qvc.vn" target="_blank" rel="noopener">Trang chủ Quốc Việt</a>
+      <span>•</span>
+      <a href="https://qvc.vn/build-pc" target="_blank" rel="noopener">Build PC</a>
+      <span>•</span>
+      <a href="https://qvc.vn/khuyen-mai" target="_blank" rel="noopener">Chương trình khuyến mại</a>
+    </div>
+  </footer>
+
+  <!-- Các module JavaScript tối ưu & file điều khiển chính -->
+  <script src="js/imageProcessor.js?v=4.0"></script>
+  <script src="js/iconRenderer.js?v=4.0"></script>
+  <script src="js/specParser.js?v=4.0"></script>
+  <script src="js/posterRenderer.js?v=4.0"></script>
+  <script src="app.js?v=4.0"></script>
+</body>
+
+</html>
